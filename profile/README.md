@@ -13,9 +13,11 @@ Our resume builder is packed with AI features to help you create the perfect res
 
 ## Resume Templates
 
+[All Resume Templates](https://resumegencv.com/resume-templates)
+
 We have a wide variety of resume templates to choose from. Whether you're a recent graduate or a seasoned professional, we have a template for you.
 
-### Our Templates
+### Templates
 
 | Template | Preview |
 |---|---|
@@ -36,3 +38,17 @@ We have a wide variety of resume templates to choose from. Whether you're a rece
 | Spain | ![Spain](resume-templates/spain.jpg) |
 | Taylor | ![Taylor](resume-templates/taylor.jpg) |
 | Vivid | ![Vivid](resume-templates/vivid.jpg) |
+
+## Cover Letter Templates
+
+[Cover Letter Templates](https://resumegencv.com/cover-letter-templates)
+
+| Template | Preview |
+|---|---|
+| Aspire | ![Aspire](coverletter-templates/Aspire.avif) |
+| DoorDash | ![DoorDash](coverletter-templates/DoorDash.avif) |
+| OpenDoor | ![OpenDoor](coverletter-templates/OpenDoor.avif) |
+
+## Other useful links
+
+- [Blog](https://resumegencv.com/blog)
